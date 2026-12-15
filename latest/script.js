@@ -581,8 +581,8 @@
         el("h2", { class: "tp-name", text: pi.name }),
         el("div", { class: "tp-role", text: pi.title + ", " + pi.department }),
         el("div", {}, bioParas(pi.bio)),
-        profileIcons({ name: pi.name, linkedin: pi.linkedin, uiu: pi.uiu }),
-        pillRow(pi.links, pi.email)
+        profileIcons({ name: pi.name, linkedin: pi.linkedin, uiu: pi.uiu, email: pi.email }),
+        pillRow(pi.links)
       ])
     ]));
 
